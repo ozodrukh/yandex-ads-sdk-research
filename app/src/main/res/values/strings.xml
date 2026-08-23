@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+
+    <item name="yandex_requested_ad" type="id" />
+    <item name="yandex_ads_events_observer" type="id" />
+
+</resources>
